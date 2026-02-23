@@ -25,6 +25,39 @@ Key Technical Features
 
 🛡️ Safety-First Guardrails: A custom @requires_approval decorator that halts autonomous execution, requiring manual human verification before any AWS remediation commands are run.
 
+## Getting Started
+
+### Prerequisites
+To run Cloud-Lens natively, you need to configure your local environment for AI inference and AWS authenticated access.
+
+1. **Install Ollama** (Local LLM Engine)
+   - Download [Ollama](https://ollama.ai/).
+   - Pull the required 3B parameter model and Embedding vector space:
+   ```bash
+   ollama pull llama3.2
+   ollama pull nomic-embed-text
+   ```
+2. **Configure AWS CLI**
+   - Ensure you are authenticated to your AWS account. The LangGraph agent inherits your local Boto3 session.
+   ```bash
+   aws configure
+   ```
+
+### Installation
+Clone the repository and install the dependencies. (Python 3.12+ recommended).
+
+```bash
+git clone https://github.com/nishant42/Cloudgen.git
+cd Cloudgen
+pip install -e .
+```
+
+## Running the Dashboard
+You can run the web-based Streamlit UI via:
+```bash
+streamlit run app.py
+```
+
 💸 Cost-Aware Intelligence: Integrates with AWS Cost Explorer to cross-reference resource usage with actual billing data, providing "Sticker vs. Net" cost analysis.
 
 The Tech Stack
