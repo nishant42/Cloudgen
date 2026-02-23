@@ -1,7 +1,17 @@
-# Cloudgen
+# ☁️ Cloud-Lens
+Cloud-Lens is an intelligent, agentic AWS infrastructure discovery engine designed for autonomous querying, cost analysis, and security remediation. 
+
+Powered by **LangGraph**, **Ollama**, and **boto3**, it dynamically discovers EC2 instances, VPC maps, and S3 security perimeters without hallucinating data.
+
+### The Agentic Chat Interface
+![Cloud-Lens AI Chat Interface](docs/images/chat_ui.png)
+
+### The Interactive Architecture Graph
+![Cloud-Lens Force Directed Architecture Graph](docs/images/graph_ui.png)
+
+## Features
 cloud-lensShort Description: > A self-healing, AI-native AWS infrastructure auditor. Uses Multi-threaded Discovery, Semantic RAG (MongoDB), and ReAct Agents to bridge the gap between complex cloud architecture and natural language reasoning.
 
-Overview
 Cloud-Lens is a professional-grade Python library designed to transform messy AWS infrastructure data into actionable, AI-ready context. Unlike standard cloud scanners, Cloud-Lens acts as an Agentic Bridge, allowing developers to query, audit, and remediate their cloud environments using local LLMs (via Ollama) or Cloud AI (GPT-4o).
 
 Built for reliability and cost-efficiency, it implements high-performance engineering patterns like Bulk-Fetching, Semantic Caching, and Human-in-the-Loop safety guardrails.
